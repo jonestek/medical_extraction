@@ -1,29 +1,41 @@
-# Medical Transcription Structured Information Extractor
+# Medical Transcription Extractor, ICD Linker & Visualizer
 
-This repository provides a containerized Python application that uses the OpenAI Structured Outputs API (`gpt-4o-mini`) to extract structured information (Patient Age, Recommended Treatment/Procedure, and Medical Specialty) from raw, unstructured medical transcriptions.
+A Python data pipeline that uses OpenAI (`gpt-4o-mini`) and Pydantic schemas to parse unstructured clinical notes into validated records—linking patient ailments to ICD codes—and generates visual insights using Matplotlib and Seaborn. This project was upgraded/enhanced from the previous version with greater accuracy linking ICD codes. This would be beneficial to healthcare and insurance organizations.
 
-## Project Structure
-- `main.py`: The main Python script to run the extraction pipeline.
-- `requirements.txt`: Python packages needed to run the application.
-- `Containerfile`: Podman/Docker specification to containerize the app.
-- `medical_transcription_dataset.csv`: Input source containing unstructured medical transcripts.
+## Key Features
+* **ICD Code Mapping:** Identifies patient ailments from free-text clinical notes and links them to corresponding ICD codes.
+* **Schema-Enforced Extraction:** Uses Pydantic to guarantee consistent, structured fields (ailments, ICD codes, patient age, recommended care, and medical specialty).
+* **Clinical Data Visualization:** Uses Matplotlib and Seaborn to plot trends across extracted ailments, treatment recommendations, and medical specialties.
+
+## Files in This Repository
+* `main_py.py`: Runs the extraction, ICD-linking, and visualization workflow.
+* `requirements.txt`: Lists the Python dependencies (`openai`, `pydantic`, `pandas`, `matplotlib`, `seaborn`) required to run the script.
 
 ## Prerequisites
-- **Podman** (or Docker) installed on your system.
-- An **OpenAI API Key**.
+* Python 3.9 or higher
+* An active OpenAI API key
 
-## How to Deploy and Run with Podman
+## Local Setup and Usage
 
-### 1. Build the Container Image
-```bash
-podman build -t medical-extractor -f Containerfile .
-```
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com
+   cd medical_extraction
+   ```
 
-### 2. Run the Container
-Pass your OpenAI API key as an environment variable to process the transcription CSV:
-```bash
-podman run -it --rm \
-  -e OPENAI_API_KEY="your_actual_openai_api_key_here" \
-  -v $(pwd)/medical_transcription_dataset.csv:/app/medical_transcription_dataset.csv \
-  medical-extractor
-```
+2. **Create and activate a virtual environment:**
+   ```powershell
+   python -m venv venv
+   .\venv\Scripts\Activate.ps1
+   ```
+
+3. **Install dependencies:**
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+4. **Set your API key and run the script:**
+   ```powershell
+   \$env:OPENAI_API_KEY="your_api_key_here"
+   python main_py.py
+   ```
