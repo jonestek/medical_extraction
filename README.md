@@ -5,7 +5,7 @@ A Python data pipeline that uses OpenAI (`gpt-4o-mini`) and Pydantic schemas to 
 ## Key Features
 * **ICD Code Mapping:** Identifies patient ailments from free-text clinical notes and links them to corresponding ICD codes.
 * **Schema-Enforced Extraction:** Uses Pydantic to guarantee consistent, structured fields (ailments, ICD codes, patient age, recommended care, and medical specialty).
-* **Clinical Data Visualization:** Uses Matplotlib and Seaborn to plot trends across extracted ailments and the patient's age.
+* **Clinical Data Visualization:** Uses Matplotlib and Seaborn to plot trends across extracted ailments and the number of transcriptions.
 
 ## Files in This Repository
 * `main_py.py`: Runs the extraction, ICD-linking, and visualization workflow.
