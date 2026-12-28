@@ -1,0 +1,245 @@
+﻿"ICD-10 MS-DRGs Version 44.1 Effective April 01, 2027",,,,
+"The Centers for Medicare & Medicaid Services (CMS) is implementing 93 new procedure codes into the International Classification of Diseases, Tenth Revision, Procedure Coding System (ICD-10-PCS), effective April 01, 2027. 
+
+The ICD-10 MS-DRG Grouper assigns each case into an MS-DRG based on the reported diagnosis and procedure codes and demographic information (age, sex, and discharge status). 
+
+The ICD-10 Medicare Code Editor (MCE) Version 44.1 software uses edits to detect and report errors in the claims data for the ICD-10 codes reported to validate correct coding on claims for discharges on or after April 01, 2027. 
+
+The ICD-10 MS-DRG Grouper software package to accommodate these 93 new procedure codes, Version 44.1, is effective for discharges on or after April 01, 2027. 
+
+Assignment of the 93 new ICD-10-PCS procedure codes is as follows:",,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+Version 44.1 - NEW PROCEDURE CODES,,,,
+Procedure Code,Description,O.R.,MDC,MS-DRG
+02703Z7*,"Dilation of Coronary Artery, One Artery, Cutting Balloon, Percutaneous Approach",N,,
+02703Z8*,"Dilation of Coronary Artery, One Artery, Scoring Balloon, Percutaneous Approach",N,,
+02703Z9*,"Dilation of Coronary Artery, One Artery, Super High-Pressure Balloon, Percutaneous Approach",N,,
+02703ZA*,"Dilation of Coronary Artery, One Artery, Cutting Balloon, Bifurcation, Percutaneous Approach",N,,
+02703ZB*,"Dilation of Coronary Artery, One Artery, Scoring Balloon, Bifurcation, Percutaneous Approach",N,,
+02703ZC*,"Dilation of Coronary Artery, One Artery, Super High-Pressure Balloon, Bifurcation, Percutaneous Approach",N,,
+02713Z7*,"Dilation of Coronary Artery, Two Arteries, Cutting Balloon, Percutaneous Approach",N,,
+02713Z8*,"Dilation of Coronary Artery, Two Arteries, Scoring Balloon, Percutaneous Approach",N,,
+02713Z9*,"Dilation of Coronary Artery, Two Arteries, Super High-Pressure Balloon, Percutaneous Approach",N,,
+02713ZA*,"Dilation of Coronary Artery, Two Arteries, Cutting Balloon, Bifurcation, Percutaneous Approach",N,,
+02713ZB*,"Dilation of Coronary Artery, Two Arteries, Scoring Balloon, Bifurcation, Percutaneous Approach",N,,
+02713ZC*,"Dilation of Coronary Artery, Two Arteries, Super High-Pressure Balloon, Bifurcation, Percutaneous Approach",N,,
+02723Z7*,"Dilation of Coronary Artery, Three Arteries, Cutting Balloon, Percutaneous Approach",N,,
+02723Z8*,"Dilation of Coronary Artery, Three Arteries, Scoring Balloon, Percutaneous Approach",N,,
+02723Z9*,"Dilation of Coronary Artery, Three Arteries, Super High-Pressure Balloon, Percutaneous Approach",N,,
+02723ZA*,"Dilation of Coronary Artery, Three Arteries, Cutting Balloon, Bifurcation, Percutaneous Approach",N,,
+02723ZB*,"Dilation of Coronary Artery, Three Arteries, Scoring Balloon, Bifurcation, Percutaneous Approach",N,,
+02723ZC*,"Dilation of Coronary Artery, Three Arteries, Super High-Pressure Balloon, Bifurcation, Percutaneous Approach",N,,
+02733Z7*,"Dilation of Coronary Artery, Four or More Arteries, Cutting Balloon, Percutaneous Approach",N,,
+02733Z8*,"Dilation of Coronary Artery, Four or More Arteries, Scoring Balloon, Percutaneous Approach",N,,
+02733Z9*,"Dilation of Coronary Artery, Four or More Arteries, Super High-Pressure Balloon, Percutaneous Approach",N,,
+02733ZA*,"Dilation of Coronary Artery, Four or More Arteries, Cutting Balloon, Bifurcation, Percutaneous Approach",N,,
+02733ZB*,"Dilation of Coronary Artery, Four or More Arteries, Scoring Balloon, Bifurcation, Percutaneous Approach",N,,
+02733ZC*,"Dilation of Coronary Artery, Four or More Arteries, Super High-Pressure Balloon, Bifurcation, Percutaneous Approach",N,,
+02RF38K,"Replacement of Aortic Valve with Zooplastic Tissue, In Existing Valve, Percutaneous Approach",Y,05,"266, 267"
+,,,,"981, 982, 983"
+04L00CK,"Occlusion of Lumbar Artery with Extraluminal Device, Open Approach",Y,05,"268, 269"
+,,,06,"356, 357, 358"
+,,,21,"907, 908, 909"
+,,,24,"957, 958, 959"
+,,,,"981, 982, 983"
+04L00CL,"Occlusion of Gonadal Artery with Extraluminal Device, Open Approach",Y,05,"268, 269"
+,,,06,"356, 357, 358"
+,,,21,"907, 908, 909"
+,,,24,"957, 958, 959"
+,,,,"981, 982, 983"
+04L00DK,"Occlusion of Lumbar Artery with Intraluminal Device, Open Approach",Y,05,"268, 269"
+,,,06,"356, 357, 358"
+,,,21,"907, 908, 909"
+,,,24,"957, 958, 959"
+,,,,"981, 982, 983"
+04L00DL,"Occlusion of Gonadal Artery with Intraluminal Device, Open Approach",Y,05,"268, 269"
+,,,06,"356, 357, 358"
+,,,21,"907, 908, 909"
+,,,24,"957, 958, 959"
+,,,,"981, 982, 983"
+04L00ZK,"Occlusion of Lumbar Artery, Open Approach",Y,05,"268, 269"
+,,,06,"356, 357, 358"
+,,,21,"907, 908, 909"
+,,,24,"957, 958, 959"
+,,,,"981, 982, 983"
+04L00ZL,"Occlusion of Gonadal Artery, Open Approach",Y,05,"268, 269"
+,,,06,"356, 357, 358"
+,,,21,"907, 908, 909"
+,,,24,"957, 958, 959"
+,,,,"981, 982, 983"
+04L03CK,"Occlusion of Lumbar Artery with Extraluminal Device, Percutaneous Approach",Y,05,"268, 269"
+,,,06,"356, 357, 358"
+,,,21,"907, 908, 909"
+,,,24,"957, 958, 959"
+,,,,"981, 982, 983"
+04L03CL,"Occlusion of Gonadal Artery with Extraluminal Device, Percutaneous Approach",Y,05,"268, 269"
+,,,06,"356, 357, 358"
+,,,21,"907, 908, 909"
+,,,24,"957, 958, 959"
+,,,,"981, 982, 983"
+04L03DK,"Occlusion of Lumbar Artery with Intraluminal Device, Percutaneous Approach",Y,05,"268, 269"
+,,,06,"356, 357, 358"
+,,,21,"907, 908, 909"
+,,,24,"957, 958, 959"
+,,,,"981, 982, 983"
+04L03DL,"Occlusion of Gonadal Artery with Intraluminal Device, Percutaneous Approach",Y,05,"268, 269"
+,,,06,"356, 357, 358"
+,,,21,"907, 908, 909"
+,,,24,"957, 958, 959"
+,,,,"981, 982, 983"
+04L03ZK,"Occlusion of Lumbar Artery, Percutaneous Approach",Y,05,"268, 269"
+,,,06,"356, 357, 358"
+,,,21,"907, 908, 909"
+,,,24,"957, 958, 959"
+,,,,"981, 982, 983"
+04L03ZL,"Occlusion of Gonadal Artery, Percutaneous Approach",Y,05,"268, 269"
+,,,06,"356, 357, 358"
+,,,21,"907, 908, 909"
+,,,24,"957, 958, 959"
+,,,,"981, 982, 983"
+04L04CK,"Occlusion of Lumbar Artery with Extraluminal Device, Percutaneous Endoscopic Approach",Y,05,"268, 269"
+,,,06,"356, 357, 358"
+,,,21,"907, 908, 909"
+,,,24,"957, 958, 959"
+,,,,"981, 982, 983"
+04L04CL,"Occlusion of Gonadal Artery with Extraluminal Device, Percutaneous Endoscopic Approach",Y,05,"268, 269"
+,,,06,"356, 357, 358"
+,,,21,"907, 908, 909"
+,,,24,"957, 958, 959"
+,,,,"981, 982, 983"
+04L04DK,"Occlusion of Lumbar Artery with Intraluminal Device, Percutaneous Endoscopic Approach",Y,05,"268, 269"
+,,,06,"356, 357, 358"
+,,,21,"907, 908, 909"
+,,,24,"957, 958, 959"
+,,,,"981, 982, 983"
+04L04DL,"Occlusion of Gonadal Artery with Intraluminal Device, Percutaneous Endoscopic Approach",Y,05,"268, 269"
+,,,06,"356, 357, 358"
+,,,21,"907, 908, 909"
+,,,24,"957, 958, 959"
+,,,,"981, 982, 983"
+04L04ZK,"Occlusion of Lumbar Artery, Percutaneous Endoscopic Approach",Y,05,"268, 269"
+,,,06,"356, 357, 358"
+,,,21,"907, 908, 909"
+,,,24,"957, 958, 959"
+,,,,"981, 982, 983"
+04L04ZL,"Occlusion of Gonadal Artery, Percutaneous Endoscopic Approach",Y,05,"268, 269"
+,,,06,"356, 357, 358"
+,,,21,"907, 908, 909"
+,,,24,"957, 958, 959"
+,,,,"981, 982, 983"
+0KHX04Z,"Insertion of Pacemaker, Single Chamber into Upper Muscle, Open Approach",N**,05,"210, 211"
+0KHX05Z,"Insertion of Pacemaker, Single Chamber Rate Responsive into Upper Muscle, Open Approach",N**,05,"210, 211"
+0KHX06Z,"Insertion of Pacemaker, Dual Chamber into Upper Muscle, Open Approach",N**,05,"210, 211"
+0KHX07Z,"Insertion of Cardiac Resynchronization Pacemaker Pulse Generator into Upper Muscle, Open Approach",N**,05,"210, 211"
+0KHX08Z,"Insertion of Defibrillator Generator into Upper Muscle, Open Approach",Y,05,245
+,,,,"981, 982, 983"
+0KHX09Z,"Insertion of Cardiac Resynchronization Defibrillator Pulse Generator into Upper Muscle, Open Approach",Y,05,245
+,,,,"981, 982, 983"
+0SD90ZZ,"Extraction of Right Hip Joint, Open Approach",Y,08,"500, 501, 502"
+,,,21,"907, 908, 909"
+,,,,"987, 988, 989"
+0SD94ZZ,"Extraction of Right Hip Joint, Percutaneous Endoscopic Approach",Y,08,"500, 501, 502"
+,,,21,"907, 908, 909"
+,,,,"987, 988, 989"
+0SDB0ZZ,"Extraction of Left Hip Joint, Open Approach",Y,08,"500, 501, 502"
+,,,21,"907, 908, 909"
+,,,,"987, 988, 989"
+0SDB4ZZ,"Extraction of Left Hip Joint, Percutaneous Endoscopic Approach",Y,08,"500, 501, 502"
+,,,21,"907, 908, 909"
+,,,,"987, 988, 989"
+0SDC0ZZ,"Extraction of Right Knee Joint, Open Approach",Y,08,"500, 501, 502"
+,,,21,"907, 908, 909"
+,,,,"987, 988, 989"
+0SDC4ZZ,"Extraction of Right Knee Joint, Percutaneous Endoscopic Approach",Y,08,"500, 501, 502"
+,,,21,"907, 908, 909"
+,,,,"987, 988, 989"
+0SDD0ZZ,"Extraction of Left Knee Joint, Open Approach",Y,08,"500, 501, 502"
+,,,21,"907, 908, 909"
+,,,,"987, 988, 989"
+0SDD4ZZ,"Extraction of Left Knee Joint, Percutaneous Endoscopic Approach",Y,08,"500, 501, 502"
+,,,21,"907, 908, 909"
+,,,,"987, 988, 989"
+0T7D8Z1*,"Dilation of Urethra using Drug-Coated Balloon, Via Natural or Artificial Opening Endoscopic",N,,
+0TXB0ZF,"Transfer Bladder to Bladder Neck, Open Approach",Y,11,"653, 654, 655"
+,,,21,"907, 908, 909"
+,,,24,"957, 958, 959"
+,,,,"981, 982, 983"
+0TXB0ZG,"Transfer Bladder to Urethra, Open Approach",Y,11,"653, 654, 655"
+,,,21,"907, 908, 909"
+,,,24,"957, 958, 959"
+,,,,"981, 982, 983"
+0TXB4ZF,"Transfer Bladder to Bladder Neck, Percutaneous Endoscopic Approach",Y,11,"653, 654, 655"
+,,,21,"907, 908, 909"
+,,,24,"957, 958, 959"
+,,,,"981, 982, 983"
+0TXB4ZG,"Transfer Bladder to Urethra, Percutaneous Endoscopic Approach",Y,11,"653, 654, 655"
+,,,21,"907, 908, 909"
+,,,24,"957, 958, 959"
+,,,,"981, 982, 983"
+5A1DF01,"Performance of Urinary Filtration, Continuous, 18 or Less Hours Per Day, Selective Cytopheresis",N**,PRE,019
+,,,11,"650, 651"
+5A1DF0Z,"Performance of Urinary Filtration, Continuous, 18 or Less Hours Per Day",N**,PRE,019
+,,,11,"650, 651"
+6A3Z20Z*,"Hyperthermia using Wearable Garment with Integrated Control System for Interstitial Fluid Removal, Continuous",N,,
+F070YD1,Electrotherapeutic Treatment of Neurological System - Head and Neck using Transcutaneous Spinal Cord Stimulation,N**,23,"945, 946"
+F071YD1,Electrotherapeutic Treatment of Neurological System - Upper Back / Upper Extremity using Transcutaneous Spinal Cord Stimulation,N**,23,"945, 946"
+F072YD1,Electrotherapeutic Treatment of Neurological System - Lower Back / Lower Extremity using Transcutaneous Spinal Cord Stimulation,N**,23,"945, 946"
+X0H008C,"Insertion of Electrode Array, Single into Brain, Open Approach, New Technology Group 12",Y,01,"023, 024, 025, 026, 027"
+,,,21,"907, 908, 909"
+,,,24,955
+,,,,"981, 982, 983"
+X0H009C,"Insertion of Electrode Array, Multiple into Brain, Open Approach, New Technology Group 12",Y,01,"023, 024, 025, 026, 027"
+,,,21,"907, 908, 909"
+,,,24,955
+,,,,"981, 982, 983"
+X2F63QC,"Fragmentation of Right Common Carotid Artery using Intravascular Lithotripsy, Percutaneous Approach, New Technology Group 12",Y,05,"252, 253, 254"
+,,,,"987, 988, 989"
+X2F73QC,"Fragmentation of Left Common Carotid Artery using Intravascular Lithotripsy, Percutaneous Approach, New Technology Group 12",Y,05,"252, 253, 254"
+,,,,"987, 988, 989"
+X2F83QC,"Fragmentation of Right Internal Carotid Artery using Intravascular Lithotripsy, Percutaneous Approach, New Technology Group 12",Y,05,"252, 253, 254"
+,,,,"987, 988, 989"
+X2F93QC,"Fragmentation of Left Internal Carotid Artery using Intravascular Lithotripsy, Percutaneous Approach, New Technology Group 12",Y,05,"252, 253, 254"
+,,,,"987, 988, 989"
+X2FA3QC,"Fragmentation of Right External Carotid Artery using Intravascular Lithotripsy, Percutaneous Approach, New Technology Group 12",Y,05,"252, 253, 254"
+,,,,"987, 988, 989"
+X2FB3QC,"Fragmentation of Left External Carotid Artery using Intravascular Lithotripsy, Percutaneous Approach, New Technology Group 12",Y,05,"252, 253, 254"
+,,,,"987, 988, 989"
+XNH10JC,"Insertion of Brain-Computer Interface Device into Skull, Open Approach, New Technology Group 12",Y,01,"023, 024, 025, 026, 027"
+,,,21,"907, 908, 909"
+,,,24,955
+,,,,"981, 982, 983"
+XW033DC*,"Introduction of Cefepime-zidebactam Anti-infective into Peripheral Vein, Percutaneous Approach, New Technology Group 12",N,,
+XW033FC*,"Introduction of Tanruprubart Complement Inhibitor into Peripheral Vein, Percutaneous Approach, New Technology Group 12",N,,
+XW033HC,"Introduction of Mivocabtagene Autoleucel into Peripheral Vein, Percutaneous Approach, New Technology Group 12",N**,PRE,018
+XW033JC*,"Introduction of Imlifidase into Peripheral Vein, Percutaneous Approach, New Technology Group 12",N,,
+XW043DC*,"Introduction of Cefepime-zidebactam Anti-infective into Central Vein, Percutaneous Approach, New Technology Group 12",N,,
+XW043FC*,"Introduction of Tanruprubart Complement Inhibitor into Central Vein, Percutaneous Approach, New Technology Group 12",N,,
+XW043HC,"Introduction of Mivocabtagene Autoleucel into Central Vein, Percutaneous Approach, New Technology Group 12",N**,PRE,018
+XW043JC*,"Introduction of Imlifidase into Central Vein, Percutaneous Approach, New Technology Group 12",N,,
+XW0J3MC*,"Introduction of Sirolimus-Eluting Balloon Technology into Coronary Artery, One Artery, Percutaneous Approach, New Technology Group 12",N,,
+XW0K3MC*,"Introduction of Sirolimus-Eluting Balloon Technology into Coronary Artery, Two Arteries, Percutaneous Approach, New Technology Group 12",N,,
+XW0L3MC*,"Introduction of Sirolimus-Eluting Balloon Technology into Coronary Artery, Three Arteries, Percutaneous Approach, New Technology Group 12",N,,
+XW0M3MC*,"Introduction of Sirolimus-Eluting Balloon Technology into Coronary Artery, Four or More Arteries, Percutaneous Approach, New Technology Group 12",N,,
+XW133EC,"Transfusion of Bone Marrow, Cryopreserved Organ Donor-derived into Peripheral Vein, Percutaneous Approach, New Technology Group 12",N**,PRE,014
+XW133GC,"Transfusion of Ristoglogene Autogetemcel into Peripheral Vein, Percutaneous Approach, New Technology Group 12",N**,PRE,"016, 017"
+XW143EC,"Transfusion of Bone Marrow, Cryopreserved Organ Donor-derived into Central Vein, Percutaneous Approach, New Technology Group 12",N**,PRE,014
+XW143GC,"Transfusion of Ristoglogene Autogetemcel into Central Vein, Percutaneous Approach, New Technology Group 12",N**,PRE,"016, 017"
+,,,,
+,Notes:,,,
+,"(*)-As the procedure codes are designated as non-O.R. procedures, there is no assigned MDC or MS-DRG. The ICD-10 MS-DRG assignment is dependent on the reported principal diagnosis, any secondary diagnoses defined as a complication or comorbidity (CC) or major complication or comorbidity (MCC), procedures or services performed, age, sex, and discharge status. ",,,
+,(**)-Non-O.R. procedure affecting the MS-DRG assignment.,,,
+,,,,
+,"The ICD-10 MS-DRG V44.1 Grouper Software, Definitions Manual Table of Contents and the Definitions of Medicare Code Edits V44.1 manual will be available at:",,,
+,https://www.cms.gov/Medicare/Medicare-Fee-for-Service-Payment/AcuteInpatientPPS/MS-DRG-Classifications-and-Software.html ,,,
+,,,,
+,"The Code Tables, Index and related Addenda files for the 93 new procedure codes will be available at: ",,,
+,https://www.cms.gov/medicare/coding-billing/icd-10-codes ,,,

@@ -1,0 +1,31 @@
+﻿"ICD-10 MS-DRGs Version 44.1 Effective April 01, 2027",,,,
+"The Centers for Disease Control and Prevention’s (CDC) National Center for Health Statistics (NCHS) is implementing two new diagnosis codes into the International Classification of Diseases, Tenth Revision, Clinical Modification (ICD-10-CM), effective April 01, 2027. 
+
+The ICD-10 MS-DRG Grouper assigns each case into an MS-DRG based on the reported diagnosis and procedure codes and demographic information (age, sex, and discharge status). 
+
+The ICD-10 Medicare Code Editor (MCE) Version 44.1 software uses edits to detect and report errors in the claims data for the ICD-10 codes reported to validate correct coding on claims for discharges on or after April 01, 2027. 
+
+The ICD-10 MS-DRG Grouper software package to accommodate these two new diagnosis codes, Version 44.1, is effective for discharges on or after April 01, 2027. 
+
+Assignment of the two ICD-10-CM diagnosis codes is as follows:",,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+Version 44.1 - NEW DIAGNOSIS CODES,,,,
+Diagnosis Code,Description,CC,MDC,MS-DRG
+L30.81,Chronic dermatitis following topical steroid use ,N,09,"606, 607"
+L30.89,Other specified dermatitis,N,09,"606, 607"
+,,,,
+,Notes:,,,
+,"The ICD-10 MS-DRG V44.1 Grouper Software, Definitions Manual Table of Contents and the Definitions of Medicare Code Edits V44.1 manual will be available at:",,,
+,https://www.cms.gov/Medicare/Medicare-Fee-for-Service-Payment/AcuteInpatientPPS/MS-DRG-Classifications-and-Software.html ,,,
+,,,,
+,The Index and Tabular Addenda for the two new diagnosis codes will be available via the CDC website at: ,,,
+,https://www.cdc.gov/nchs/icd/icd-10-cm/files.html,,,

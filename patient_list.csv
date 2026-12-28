@@ -1,0 +1,101 @@
+name,age,medical_ailment,treatment
+Jessica Brown,31,Nosebleed and bruised hip after a minor car accident,rest and physical therapy
+Marcus Lee,45,Seasonal allergic rhinitis,Nonprescription antihistamine as directed and allergen-reduction measures
+Ava Patel,27,Mild ankle sprain,"Supportive wrap, rest, and gradual return to activity"
+Noah Garcia,52,Tension headache,"Hydration, rest, and clinician-recommended pain relief"
+Mia Thompson,38,Acute lower back strain,Activity modification and physical therapy exercises
+Ethan Wilson,64,Knee osteoarthritis,Low-impact exercise and clinician-supervised pain management
+Sofia Martinez,22,Sore throat with negative rapid strep test,"Fluids, rest, and symptom relief as directed"
+Liam Anderson,34,Mild contact dermatitis,Avoidance of suspected irritant and clinician-recommended topical treatment
+Isabella Nguyen,47,Gastroesophageal reflux symptoms,Meal-timing changes and clinician-recommended acid-reducing treatment
+Oliver Davis,29,Small superficial kitchen cut,Wound cleaned and dressed; routine healing instructions
+Amira Hassan,56,Elevated blood pressure at routine screening,Repeat measurements and follow-up with primary care
+Caleb Robinson,41,Acute sinus congestion,"Fluids, saline rinses, and symptom monitoring"
+Grace Kim,19,Mild dehydration after exercise,Oral fluids and gradual return to activity-exercise
+Benjamin Clark,73,Cataract in one eye,Eye specialist evaluation and planned follow-up
+Layla Johnson,33,Iron deficiency,Clinician-directed iron supplementation and follow-up blood testing
+Henry Wright,60,"Type 2 diabetes, stable","Ongoing clinician-directed medication, nutrition planning, and glucose monitoring"
+Chloe Scott,25,Uncomplicated urinary tract infection,Clinician-prescribed medication and follow-up if symptoms persist
+Daniel Green,48,Shoulder strain from repetitive work,Temporary activity changes and physical therapy
+Nora Baker,36,Migraine without aura,Rest in a quiet room and clinician-recommended migraine treatment
+Samuel Adams,68,Hearing loss related to aging,Hearing evaluation and discussion of hearing-aid options
+Zoe Nelson,30,Mild acne,Gentle skin care and clinician-recommended topical treatment
+Gabriel Hill,54,Vitamin D deficiency,Clinician-directed supplementation and follow-up testing
+Aria Mitchell,43,Plantar fasciitis,"Supportive footwear, stretching, and physical therapy if needed"
+David Perez,24,"Conjunctivitis, likely viral","Hand hygiene, comfort care, and evaluation if symptoms worsen"
+Elena Roberts,62,"Hypothyroidism, stable",Ongoing prescribed medication and periodic thyroid testing
+Isaac Turner,39,Mild food-related indigestion,"Hydration, smaller meals, and monitoring for recurring symptoms"
+Priya Shah,51,Carpal tunnel symptoms,Wrist-position adjustments and clinician-recommended splinting
+Matthew Collins,28,Mild sunburn,"Cool compresses, fluids, and skin protection while healing"
+Lily Edwards,46,Anxiety symptoms related to work stress,Primary-care follow-up and discussion of counseling options
+Owen Stewart,70,Osteoporosis,Clinician-directed bone-health plan and fall-prevention measures
+Hana Ali,32,"Mild asthma, well controlled",Use of prescribed inhaler and routine clinician follow-up
+Jack Morris,57,High cholesterol,Nutrition and activity plan with clinician-directed medication as appropriate
+Camila Rivera,21,Mild motion sickness,Preventive strategies and clinician-recommended symptom relief
+Luke Cook,44,Tennis elbow,Temporary reduction in aggravating activity and physical therapy
+Maya Rogers,35,Constipation,"Fluids, dietary fiber, and follow-up if symptoms continue"
+Wyatt Morgan,66,Benign positional vertigo,Clinical assessment and guided repositioning treatment
+Leah Bell,26,Mild eczema flare,Moisturizer and clinician-recommended topical care
+Julian Murphy,50,Sleep difficulty,Sleep-routine adjustments and primary-care follow-up
+Aaliyah Bailey,40,Mild knee sprain,Supportive care and gradual return to normal activity
+Nathan Cooper,59,"Chronic obstructive pulmonary disease, stable",Prescribed inhaler plan and routine respiratory follow-up
+Ruby Richardson,23,Acute viral upper respiratory infection,"Rest, fluids, and symptom monitoring"
+Dylan Cox,37,Mild gastritis symptoms,Avoidance of triggers and clinician-recommended treatment
+Fatima Ward,63,Glaucoma,Ongoing prescribed eye drops and ophthalmology monitoring
+Leo Torres,18,Mild concussion after a sports collision,"Clinical assessment, relative rest, and supervised return-to-play plan"
+Sana Ahmed,49,"Rheumatoid arthritis, stable",Ongoing specialist-directed medication and monitoring
+Aaron Peterson,42,Mild seasonal asthma flare,Prescribed rescue plan and clinician follow-up
+Eva Gray,31,Mild lactose intolerance symptoms,Dietary adjustments and symptom tracking
+Christopher Ramirez,72,"Atrial fibrillation, stable",Ongoing cardiology-directed medication and monitoring
+Jade James,27,Mild wrist sprain,Supportive brace and activity modification
+Adrian Watson,55,"Chronic kidney disease, stable",Regular kidney-function monitoring and clinician-directed care
+Stella Brooks,34,Mild anemia,Follow-up testing and clinician-directed treatment based on cause
+Dominic Kelly,61,Benign prostatic enlargement symptoms,Primary-care evaluation and clinician-directed management
+Yasmin Sanders,20,Mild tension headache after studying,"Rest, hydration, and screen breaks"
+Eli Price,46,Mild allergic skin reaction,Avoidance of suspected trigger and clinician-recommended treatment
+Mei Foster,58,Prediabetes,Nutrition and activity counseling with periodic blood testing
+Ryan Butler,33,Mild calf muscle strain,Temporary activity reduction and gradual stretching
+Lucia Simmons,67,"Age-related macular degeneration, early stage",Eye-specialist monitoring and recommended eye-health plan
+Miles Fisher,25,Mild nausea during a viral illness,"Small sips of fluids, rest, and symptom monitoring"
+Anika Barnes,53,Chronic migraine,Neurology follow-up and clinician-directed prevention plan
+Thomas Henderson,74,Mild hearing impairment,Hearing assessment and communication-support options
+Serena Coleman,29,Mild bacterial skin infection,Clinician-prescribed treatment and wound-care instructions
+Evan Jenkins,48,Sciatica symptoms,"Clinical evaluation, activity guidance, and physical therapy"
+Diana Perry,65,"Heart failure, stable",Cardiology-directed medication and scheduled monitoring
+Kai Powell,22,Mild dehydration during hot weather,"Oral fluids, cooling, and return precautions"
+Rachel Long,39,Irritable bowel symptoms,Symptom diary and clinician-guided dietary review
+Mohammed Patterson,56,Chronic migraine with stable pattern,Prescribed treatment plan and routine follow-up
+Alice Hughes,30,Mild allergic conjunctivitis,Avoidance of triggers and clinician-recommended eye drops
+Jordan Flores,44,Mild Achilles tendon irritation,Reduced impact activity and physical therapy guidance
+Talia Washington,51,Osteoarthritis of the hands,Joint-protection strategies and clinician-directed symptom care
+Andrew Butler,69,Stable coronary artery disease,Ongoing cardiology-directed medication and follow-up
+Piper Simmons,24,Mild canker sore,Oral comfort measures and monitoring until healed
+George Foster,62,"Chronic bronchitis, stable",Prescribed respiratory care plan and routine follow-up
+Imani Gonzales,36,Mild panic-like episodes,Primary-care assessment and discussion of counseling support
+Peter Bryant,47,Mild food poisoning symptoms,"Fluids, rest, and medical evaluation if symptoms become severe"
+Nina Alexander,28,Mild shin splints,Temporary reduction in running and gradual training adjustments
+Victor Russell,71,"Type 2 diabetes, stable",Prescribed care plan and routine monitoring
+Molly Griffin,41,Mild neck strain,"Gentle movement, activity adjustments, and follow-up if persistent"
+Amir Diaz,59,Chronic acid reflux,Clinician-directed treatment and lifestyle adjustments
+Claire Hayes,32,Mild iron deficiency,Clinician-directed supplementation and repeat blood testing
+Felix Myers,63,Stable epilepsy,Ongoing neurologist-directed medication and safety planning
+Esme Ford,26,Mild allergic reaction to pollen,Trigger avoidance and clinician-recommended symptom relief
+Colin Hamilton,52,Mild foot sprain,"Supportive footwear, rest, and gradual return to activity"
+Aisha Graham,45,"High blood pressure, under evaluation",Home readings and follow-up appointment with primary care
+Patrick Sullivan,68,Mild diverticular disease symptoms,Clinical follow-up and individualized dietary guidance
+Mina Wallace,37,Mild eczema,Regular moisturizer and clinician-recommended skin care
+Simon Woods,23,Mild viral gastroenteritis,"Oral fluids, rest, and monitoring for dehydration"
+Bianca Cole,57,Osteoporosis with no recent fracture,Specialist-directed bone-health plan and fall prevention
+Jasper West,35,Mild shoulder bursitis,Activity modification and clinician-guided physical therapy
+Rina Jordan,49,"Hypothyroidism, stable",Ongoing prescribed medication and periodic lab checks
+Eric Owens,76,Mild arthritis-related stiffness,Gentle movement and clinician-directed pain management
+Kara Reynolds,20,Mild ankle tendinitis,Reduced aggravating activity and gradual rehabilitation
+Tariq Fisher,43,Mild obstructive sleep apnea,Sleep-clinic follow-up and prescribed treatment review
+Bethany Ellis,60,Elevated cholesterol,Follow-up testing and clinician-directed risk-reduction plan
+Hugo Harrison,38,Mild acute bronchitis,"Rest, fluids, and symptom monitoring"
+Suki Gibson,27,Mild migraine,Clinician-recommended treatment and follow-up if pattern changes
+Martin McDonald,54,"Type 2 diabetes, stable",Ongoing prescribed care and periodic monitoring
+Olivia Cruz,33,Mild lower back pain after lifting,"Gentle activity, movement breaks, and follow-up if persistent"
+Rafael Marshall,66,Cataract evaluation pending,Ophthalmology follow-up and vision-safety guidance
+Neha Ortiz,42,Mild urinary urgency,Primary-care evaluation and symptom tracking
+Carter Gomez,31,Minor bruises and scratches after a bicycle fall,Wounds cleaned and dressed; advised to monitor healing
